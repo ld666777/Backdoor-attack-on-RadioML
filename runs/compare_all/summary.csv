@@ -1,0 +1,7 @@
+model,clean_accuracy,attack_success_rate,num_poisoned_train,target_class_name,attack
+cnn1d,0.21470454545454545,0.968975,12000,QPSK,badnets
+gru,0.16868181818181818,0.990875,12000,QPSK,badnets
+lstm,0.09090909090909091,1.0,12000,QPSK,badnets
+resnet1d,0.5788636363636364,0.969325,12000,QPSK,badnets
+tcn,0.09090909090909091,1.0,12000,QPSK,badnets
+cldnn,0.4153636363636364,0.9832,12000,QPSK,badnets

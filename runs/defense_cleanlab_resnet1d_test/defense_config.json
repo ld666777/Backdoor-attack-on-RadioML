@@ -1,0 +1,20 @@
+{
+  "run_dir": ".\\runs\\badnets_resnet1d_3epochs",
+  "data_path": ".\\data\\RML2016.10a_dict.pkl",
+  "defense": "cleanlab",
+  "seed": 42,
+  "batch_size": 128,
+  "remove_rate": 0.05,
+  "use_known_target": false,
+  "retrain_epochs": 5,
+  "retrain_lr": 0.0005,
+  "ft_epochs": 5,
+  "ft_lr": 0.0003,
+  "freeze_feature_extractor": false,
+  "cleanlab_folds": 3,
+  "cleanlab_remove_frac": 0.05,
+  "cleanlab_quality_method": "self_confidence",
+  "cleanlab_oof_epochs": 3,
+  "cleanlab_oof_lr": 0.0005,
+  "device": "cpu"
+}
